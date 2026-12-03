@@ -1,0 +1,28 @@
+{
+  "name": "task2-besannaser",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "scripts": {
+  "start": "node index.js",
+  "dev": "nodemon index.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tfp-nodejs/Task2-BesanNaser.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/tfp-nodejs/Task2-BesanNaser/issues"
+  },
+  "homepage": "https://github.com/tfp-nodejs/Task2-BesanNaser#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
