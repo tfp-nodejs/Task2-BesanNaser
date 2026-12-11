@@ -34,19 +34,19 @@ The server runs on `http://localhost:3000`
 ## Screenshots
 
 ### GET /products
-![All products](screenshots/all-products.png)
+![All products](screenshots/all-products.png.png)
 
 ### GET /products/2
-![Product by id](screenshots/product-by-id.png)
+![Product by id](screenshots/product-by-id.png.png)
 
 ### GET /products/99 (404 Not Found)
-![Not found](screenshots/not-found-404.png)
+![Not found](screenshots/not-found-404.png.png)
 
 ### GET /products/abc (400 Bad Request)
-![Invalid id](screenshots/invalid-id-400.png)
+![Invalid id](screenshots/invalid-id-400.png.png)
 
 ### GET /products?category=electronics
-![Filter by category](screenshots/filter-category.png)
+![Filter by category](screenshots/filter-category.png.png)
 
 ## Author
 
