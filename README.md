@@ -31,6 +31,17 @@ The server runs on `http://localhost:3000`
 | GET | `/products/:id` | Get product by ID | 200 / 404 / 400 |
 | GET | `/products?category=electronics` | Filter by category | 200 |
 
+## Project Structure
+
+```
+├── controllers/   # request handling logic
+├── data/          # in-memory products array
+├── middlewares/   # logger + ID validation
+├── routes/        # product routes (Express Router)
+├── screenshots/   # Postman test screenshots
+└── index.js       # app entry point
+```
+
 ## Screenshots
 
 ### GET /products
