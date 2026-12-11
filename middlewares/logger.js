@@ -1,0 +1,5 @@
+// Logs the HTTP method and URL of every request
+export const logger = (req, res, next) => {
+  console.log(`${req.method} ${req.originalUrl}`);
+  next();
+};
